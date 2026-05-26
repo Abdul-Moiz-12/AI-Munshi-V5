@@ -1,0 +1,15 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs & temporary
+*.log
+*.tmp
+
+# Environment / secrets (if any)
+.env
+config/local-config.js
